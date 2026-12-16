@@ -158,6 +158,9 @@
   "error_chatgpt": {
     "message": "Click the speaker icon next to each answer to read it aloud"
   },
+  "error_google_ai_overview": {
+    "message": "No AI Overview found on this page yet. Try a question-style search, or wait for the AI Overview to finish generating, then click Listen"
+  },
   "languages_heading": {
     "message": "Language Options"
   },
